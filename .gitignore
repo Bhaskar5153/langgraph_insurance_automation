@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# Environment
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated Data
+data/synthetic/
+data/medical_documents/
+data/eob_documents/
+
+# Model Artifacts
+models/
+
+# Application Logs
+logs/
+
+# Service Account Credentials
+service_account.json
+credentials.json
